@@ -43,7 +43,7 @@ I build **mobile app MVPs and production apps** with FlutterFlow and Flutter —
 ## 📱 Mobile Dev
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![FlutterFlow](https://img.shields.io/badge/FlutterFlow-4B39EF.svg?style=for-the-badge&logo=flutter&logoColor=white)
+![FlutterFlow](https://custom-icon-badges.demolab.com/badge/FlutterFlow-4B39EF.svg?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white)
