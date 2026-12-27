@@ -20,12 +20,10 @@ I build **mobile app MVPs and production apps** with FlutterFlow and Flutter —
 ## 📬 Contact
 
 💼 **Upwork:** [Hire me on Upwork](https://www.upwork.com/freelancers/~010c76d0d3f10ed0fb?viewMode=1)
+<!--🌐 **Portfolio:** https://your-portfolio-link-->
+🔗 **LinkedIn:** https://linkedin.com/in/hamza-rafeeq-flutterflow-developer
+📧 **Email:** hamzarafeeq08@email.com
 
-<!-- Add your LinkedIn / portfolio / email here when ready:
-🌐 **Portfolio:** https://your-portfolio-link
-🔗 **LinkedIn:** https://linkedin.com/in/your-profile
-📧 **Email:** your@email.com
--->
 
 ## 🔥 My Consistency Graph
 
