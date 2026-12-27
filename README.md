@@ -24,6 +24,7 @@ I build **mobile app MVPs and production apps** with FlutterFlow and Flutter —
 🔗 **LinkedIn:** https://linkedin.com/in/hamza-rafeeq-flutterflow-developer
 
 📧 **Email:** hamzarafeeq08@email.com
+💬 **WhatsApp:** [Message me on WhatsApp](https://wa.me/923472082988)
 
 
 ## 🔥 My Consistency Graph
